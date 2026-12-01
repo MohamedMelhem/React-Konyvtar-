@@ -1,0 +1,104 @@
+{
+  "books":[
+  {
+    "id": 1,
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "category": "Dystopian",
+    "isAvailable": true,
+    "rating": 5,
+    "coverColor": "#3b82f6"
+  },
+  {
+    "id": 2,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "year": 1960,
+    "category": "Classic",
+    "isAvailable": true,
+    "rating": 4,
+    "coverColor": "#10b981"
+  },
+  {
+    "id": 3,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "year": 1925,
+    "category": "Classic",
+    "isAvailable": false,
+    "rating": 2,
+    "coverColor": "#f59e0b"
+  },
+  {
+    "id": 4,
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "year": 1937,
+    "category": "Fantasy",
+    "isAvailable": true,
+    "rating": 7,
+    "coverColor": "#8b5cf6"
+  },
+  {
+    "id": 5,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": 1813,
+    "category": "Romance",
+    "isAvailable": true,
+    "rating": 3,
+    "coverColor": "#ec4899"
+  },
+  {
+    "id": 6,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "year": 1965,
+    "category": "Science Fiction",
+    "isAvailable": true,
+    "rating": 6,
+    "coverColor": "#06b6d4"
+  },
+  {
+    "id": 7,
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "year": 1951,
+    "category": "Literary Fiction",
+    "isAvailable": false,
+    "rating": 9,
+    "coverColor": "#64748b"
+  },
+  {
+    "id": 8,
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "year": 1997,
+    "category": "Fantasy",
+    "isAvailable": true,
+    "rating": 8,
+    "coverColor": "#a855f7"
+  },
+  {
+    "id": 9,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "year": 2018,
+    "category": "Non-Fiction",
+    "isAvailable": true,
+    "rating": 5,
+    "coverColor": "#14b8a6"
+  },
+  {
+    "id": 10,
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "year": 2019,
+    "category": "Thriller",
+    "isAvailable": false,
+    "rating": 4,
+    "coverColor": "#ef4444"
+  }
+]
+}
